@@ -1,0 +1,3 @@
+﻿# Household-csharp
+
+Initial README.
